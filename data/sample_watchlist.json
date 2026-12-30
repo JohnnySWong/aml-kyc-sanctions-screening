@@ -1,0 +1,1593 @@
+{
+  "source": "US OFAC SDN List (public)",
+  "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
+  "list_last_modified": "2026-12-18",
+  "extracted": "2026-12-30",
+  "full_list_rows": 19635,
+  "sample_rows": 150,
+  "entries": [
+    {
+      "id": "31671",
+      "name": "PRIGOZHINA, Polina Evgenyevna",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "15 Aug 1992",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "2677",
+      "name": "AL-ZOMOR, Abboud Abdul Latif Hassan",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "19 Apr 1947",
+      "nationality": "Egypt",
+      "pob": "Nahia, Giza, Egypt",
+      "aliases": []
+    },
+    {
+      "id": "6703",
+      "name": "AMEZCUA CONTRERAS, Jose de Jesus",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "31 Jul 1965",
+      "nationality": "Mexico",
+      "pob": "Jalisco, Mexico",
+      "aliases": [
+        "AMESCUA, Chuey",
+        "AMEZCUA, Chuy",
+        "HERNANDEZ, Adan"
+      ]
+    },
+    {
+      "id": "26121",
+      "name": "DOGAEV, Andrey",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "19 Dec 1955",
+      "nationality": "Russia",
+      "pob": "Russia",
+      "aliases": []
+    },
+    {
+      "id": "7489",
+      "name": "CHIWENGA, Constantino Guveya",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "25 Aug 1956",
+      "nationality": "Zimbabwe",
+      "pob": "Zimbabwe",
+      "aliases": []
+    },
+    {
+      "id": "10856",
+      "name": "HOJATI, Mohsen",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "28 Sep 1955",
+      "nationality": "Iran",
+      "pob": "Najafabad, Iran",
+      "aliases": []
+    },
+    {
+      "id": "27064",
+      "name": "LI, Youmin",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "19 Jul 1973",
+      "nationality": "China",
+      "pob": "Jilin, China",
+      "aliases": []
+    },
+    {
+      "id": "30263",
+      "name": "MOLINA LOPEZ, Eugenio Dario",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "02 Jun 1964",
+      "nationality": "Guatemala",
+      "pob": "Guatemala",
+      "aliases": []
+    },
+    {
+      "id": "24183",
+      "name": "ROTENBERG, Igor Arkadyevich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "09 May 1973",
+      "nationality": "Russia",
+      "pob": "St. Peterburg, Russia",
+      "aliases": []
+    },
+    {
+      "id": "15961",
+      "name": "JASHNSAZ, Seifollah",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "22 Mar 1958",
+      "nationality": "Iran",
+      "pob": "Behbahan, Iran",
+      "aliases": []
+    },
+    {
+      "id": "12793",
+      "name": "SHAHRIYARI, Behnam",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "1968",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "13088",
+      "name": "KHRISTOFOROV, Vasiliy Aleksandrovich",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "12 Mar 1972",
+      "nationality": "Russia",
+      "pob": "Dzerzhinsk, Nizhny Novgorod, Russia",
+      "aliases": [
+        "VASYA VOSKRES",
+        "VOSKRES"
+      ]
+    },
+    {
+      "id": "31145",
+      "name": "MONTERO PINZON, Julio Cesar",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "02 Jun 1982",
+      "nationality": "Mexico",
+      "pob": "Puerto Vallarta, Jalisco, Mexico",
+      "aliases": [
+        "El Tarjetas",
+        "El Chess",
+        "El Chino"
+      ]
+    },
+    {
+      "id": "11357",
+      "name": "KHAN, Abdul Qadeer",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "27 Apr 1936",
+      "nationality": "Pakistan",
+      "pob": "Bhopal, India",
+      "aliases": []
+    },
+    {
+      "id": "22987",
+      "name": "PAE, Won Uk",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "22 Aug 1969",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "31731",
+      "name": "SHAPETSKA, Yauhen Andreevich",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "30 Mar 1989",
+      "nationality": "Belarus",
+      "pob": "Minsk, Belarus",
+      "aliases": []
+    },
+    {
+      "id": "10725",
+      "name": "MAKHLUF, Rami",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "10 Jul 1969",
+      "nationality": "Syria",
+      "pob": "Syria",
+      "aliases": []
+    },
+    {
+      "id": "26983",
+      "name": "RUBIO GONZALEZ, Emmanuel Enrique",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "06 Jan 1989",
+      "nationality": "Colombia",
+      "pob": "Bogota, Colombia",
+      "aliases": []
+    },
+    {
+      "id": "11185",
+      "name": "RANGEL SILVA, Henry de Jesus",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "28 Aug 1961",
+      "nationality": "Venezuela",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "7647",
+      "name": "ADEMI, Xhevat",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "08 Dec 1962",
+      "nationality": "",
+      "pob": "Tetovo, Macedonia.",
+      "aliases": []
+    },
+    {
+      "id": "28918",
+      "name": "ASHTARI FARD, Hossein",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "1962",
+      "nationality": "Iran",
+      "pob": "Isfahan, Iran",
+      "aliases": []
+    },
+    {
+      "id": "21745",
+      "name": "KIM, Mun Chol",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "25 Mar 1957",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "21324",
+      "name": "BELAN, Aleksey Alekseyevich",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "27 Jun 1987",
+      "nationality": "Latvia",
+      "pob": "Riga, Latvia",
+      "aliases": [
+        "Abyrvaig",
+        "Abyrvalg",
+        "Fedyunya"
+      ]
+    },
+    {
+      "id": "11620",
+      "name": "NPC INTERNATIONAL",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "17301",
+      "name": "ZDRILIUK, Serhii Anatoliyovych",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "23 Jun 1972",
+      "nationality": "Ukraine",
+      "pob": "Vinnytsia Region, Ukraine",
+      "aliases": []
+    },
+    {
+      "id": "31672",
+      "name": "PRIGOZHIN, Pavel Evgenyevich",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "18 Jun 1998",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "2678",
+      "name": "AWDA, Abd Al Aziz",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "20 Dec 1950",
+      "nationality": "Palestinian",
+      "pob": "Jabaliyah, Gaza Strip",
+      "aliases": []
+    },
+    {
+      "id": "6704",
+      "name": "AMEZCUA CONTRERAS, Luis Ignacio",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "22 Feb 1964",
+      "nationality": "Mexico",
+      "pob": "Jalisco, Mexico",
+      "aliases": [
+        "LOPEZ, Luis",
+        "LOZANO, Eduardo",
+        "OCHOA, Salvador"
+      ]
+    },
+    {
+      "id": "52497",
+      "name": "EMAMJOMEH, Seyed Asadoollah",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "24 Mar 1952",
+      "nationality": "Iran",
+      "pob": "Golpayegan, Iran",
+      "aliases": [
+        "EMAMJOME, Asadollah"
+      ]
+    },
+    {
+      "id": "7513",
+      "name": "MNANGAGWA, Emmerson Dambudzo",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "15 Sep 1946",
+      "nationality": "Zimbabwe",
+      "pob": "Zvishavane, Zimbabwe",
+      "aliases": [
+        "CROCODILE"
+      ]
+    },
+    {
+      "id": "11366",
+      "name": "WISSER, Gerhard",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "02 Jul 1939",
+      "nationality": "Germany",
+      "pob": "Lohne, Germany",
+      "aliases": []
+    },
+    {
+      "id": "27471",
+      "name": "XU, Bin",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "21 Apr 1976",
+      "nationality": "China",
+      "pob": "Heze, China",
+      "aliases": []
+    },
+    {
+      "id": "30889",
+      "name": "YIP, Chuen Fat",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "03 Aug 1953",
+      "nationality": "China",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "24317",
+      "name": "BOGDANOV, Vladimir Leonidovich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "28 May 1951",
+      "nationality": "Russia",
+      "pob": "Suyerka, Uporovsky District, Tyumen Region, Russian Federation",
+      "aliases": []
+    },
+    {
+      "id": "15962",
+      "name": "NIKOUSOKHAN, Mahmoud",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "01 Jan 1961",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "13108",
+      "name": "JEGA, Ali Abbas Usman",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "1965",
+      "nationality": "Nigeria",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "13165",
+      "name": "SHUSHANASHVILI, Lasha Pavlovich",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "25 Jul 1961",
+      "nationality": "Georgia",
+      "pob": "Rustavi, Georgia",
+      "aliases": [
+        "LASHA RUSTAVSKY",
+        "LASHA TOLSTY",
+        "LASHA RUSTAVSKI"
+      ]
+    },
+    {
+      "id": "35939",
+      "name": "FLORES MENDOZA, Severo",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "09 Nov 1976",
+      "nationality": "Mexico",
+      "pob": "Tequila, Jalisco, Mexico",
+      "aliases": [
+        "Rey Mago"
+      ]
+    },
+    {
+      "id": "11358",
+      "name": "FAROOQ, Muhammad",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "12 Mar 1949",
+      "nationality": "Pakistan",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22989",
+      "name": "KANG, Min",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "07 May 1980",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32611",
+      "name": "SHMANAI, Darya",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "02 May 1993",
+      "nationality": "Belarus",
+      "pob": "Minsk, Belarus",
+      "aliases": []
+    },
+    {
+      "id": "12724",
+      "name": "NAJIB, Atif",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "1960",
+      "nationality": "Syria",
+      "pob": "Jablah, Syria",
+      "aliases": []
+    },
+    {
+      "id": "27247",
+      "name": "RUBIO GONZALEZ, David Nicolas",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "14 Apr 1987",
+      "nationality": "Colombia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "11186",
+      "name": "CARVAJAL BARRIOS, Hugo Armando",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "01 Apr 1960",
+      "nationality": "Venezuela",
+      "pob": "Puerto La Cruz, Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "7648",
+      "name": "ADILI, Gafur",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "05 Jan 1959",
+      "nationality": "",
+      "pob": "Kicevo, Macedonia.",
+      "aliases": []
+    },
+    {
+      "id": "28927",
+      "name": "DARVISH, Habil",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "1952",
+      "nationality": "Iran",
+      "pob": "Para Qeshlaq, Parsabad-Moghan, Iran",
+      "aliases": []
+    },
+    {
+      "id": "21748",
+      "name": "KIM, Tong-ho",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "18 Aug 1969",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22946",
+      "name": "AHMADZADEGAN, Sadegh",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "27 Oct 1992",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": [
+        "Nitr0jen26",
+        "Nitr0jen",
+        "el_nitr0jen"
+      ]
+    },
+    {
+      "id": "13140",
+      "name": "HEKMAT IRANIAN BANK",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22485",
+      "name": "KAMSHILOV, Oleg Anatolievich",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "1969",
+      "nationality": "Russia",
+      "pob": "Piketnoy Marjanovsky District, Omsk Region, Russia",
+      "aliases": []
+    },
+    {
+      "id": "31673",
+      "name": "PRIGOZHINA, Lyubov Valentinovna",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "26 Jun 1970",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "2682",
+      "name": "ISLAMBOULI, Mohammad Shawqi",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "15 Jan 1955",
+      "nationality": "Egypt",
+      "pob": "Egypt",
+      "aliases": []
+    },
+    {
+      "id": "6707",
+      "name": "CARO QUINTERO, Rafael",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "24 Oct 1952",
+      "nationality": "Mexico",
+      "pob": "Sinaloa, Mexico",
+      "aliases": []
+    },
+    {
+      "id": "52498",
+      "name": "EMAMJOMEH, Meisam",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "14 Feb 1980",
+      "nationality": "Iran",
+      "pob": "Iran",
+      "aliases": []
+    },
+    {
+      "id": "7522",
+      "name": "MUCHINGURI, Oppah Charm Zvipange",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "14 Dec 1958",
+      "nationality": "Zimbabwe",
+      "pob": "Mutare, Zimbabwe",
+      "aliases": []
+    },
+    {
+      "id": "11447",
+      "name": "LI, Fangwei",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "18 Sep 1972",
+      "nationality": "China",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "28366",
+      "name": "WANG, Zhiqing",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "01 Jun 1961",
+      "nationality": "China",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32451",
+      "name": "SAMAYOA RECINOS, Aler Baldomero",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "27 Feb 1967",
+      "nationality": "Guatemala",
+      "pob": "Santa Ana Huista, Huehuetenango, Guatemala",
+      "aliases": [
+        "EL CHICHARRA"
+      ]
+    },
+    {
+      "id": "51658",
+      "name": "PAVLOV, Vadim Alekseevich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "05 Dec 1977",
+      "nationality": "Russia",
+      "pob": "Kalinkovichi, Gomel Oblast, Belarus",
+      "aliases": []
+    },
+    {
+      "id": "29099",
+      "name": "DANAEI KENARSARI, Ali",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "19 May 1977",
+      "nationality": "Iran",
+      "pob": "Shemiran, Iran",
+      "aliases": []
+    },
+    {
+      "id": "15986",
+      "name": "ARABNEJAD, Hamid",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "16 Apr 1961",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "13167",
+      "name": "SHUSHANASHVILI, Kakhaber Pavlovich",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "08 Feb 1972",
+      "nationality": "Georgia",
+      "pob": "Rustavi, Georgia",
+      "aliases": [
+        "KAKHA RUSTAVSKIY"
+      ]
+    },
+    {
+      "id": "38496",
+      "name": "RIVERA ZAZUETA, Jose Angel",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "15 Aug 1987",
+      "nationality": "Mexico",
+      "pob": "Sinaloa, Mexico",
+      "aliases": [
+        "El Flaco"
+      ]
+    },
+    {
+      "id": "11360",
+      "name": "GRIFFIN, Peter",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "09 Sep 1935",
+      "nationality": "United Kingdom",
+      "pob": "Oxford, United Kingdom",
+      "aliases": []
+    },
+    {
+      "id": "22992",
+      "name": "KIM, Jong Man",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "16 Jul 1956",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32630",
+      "name": "KENIUKH, Ihar Ryhoravich",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "21 Jan 1980",
+      "nationality": "Belarus",
+      "pob": "Homel Oblast, Belarus",
+      "aliases": []
+    },
+    {
+      "id": "12725",
+      "name": "AL-ASSAD, Maher",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "08 Dec 1967",
+      "nationality": "Syria",
+      "pob": "Damascus, Syria",
+      "aliases": []
+    },
+    {
+      "id": "56632",
+      "name": "CARRETERO NAPOLITANO, Ramon",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "08 May 1965",
+      "nationality": "Panama",
+      "pob": "Colon, Panama",
+      "aliases": []
+    },
+    {
+      "id": "12882",
+      "name": "FIGUEROA SALAZAR, Amilcar Jesus",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "10 Jul 1954",
+      "nationality": "Venezuela",
+      "pob": "",
+      "aliases": [
+        "TINO"
+      ]
+    },
+    {
+      "id": "7650",
+      "name": "ALISPAHIC, Bakir",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "01 Oct 1956",
+      "nationality": "",
+      "pob": "Ahatovici, Bosnia-Herzegovina.",
+      "aliases": []
+    },
+    {
+      "id": "29802",
+      "name": "GHOLIZADEH, Hojjat",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "30 Jan 1980",
+      "nationality": "Iran",
+      "pob": "Khoy, Iran",
+      "aliases": []
+    },
+    {
+      "id": "22609",
+      "name": "LI, Hong Ri",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "05 Jul 1964",
+      "nationality": "China",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22947",
+      "name": "KEISSAR, Sina",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "20 May 1990",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": [
+        "sina_molove"
+      ]
+    },
+    {
+      "id": "15950",
+      "name": "BANDAR IMAM PETROCHEMICAL COMPANY",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": [
+        "BIPC"
+      ]
+    },
+    {
+      "id": "22555",
+      "name": "NIKULOV, Gennadii Anatolievich",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "17 Feb 1967",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32738",
+      "name": "ZHIROV, Artur Aleksandrovich",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "06 Jul 1961",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "6903",
+      "name": "AL-WALID, Mahfouz Ould",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "01 Jan 1975",
+      "nationality": "Mauritania",
+      "pob": "Mauritania",
+      "aliases": [
+        "ABU HAFS THE MAURITANIAN"
+      ]
+    },
+    {
+      "id": "6708",
+      "name": "CARRILLO FUENTES, Vicente",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "16 Oct 1962",
+      "nationality": "Mexico",
+      "pob": "Sinaloa, Mexico",
+      "aliases": []
+    },
+    {
+      "id": "52942",
+      "name": "MIRI, Sayyed Ali",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "21 Mar 1975",
+      "nationality": "Iran",
+      "pob": "Bushehr, Iran",
+      "aliases": []
+    },
+    {
+      "id": "9443",
+      "name": "MATANGA, Tandabantu Godwin",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "05 Feb 1962",
+      "nationality": "Zimbabwe",
+      "pob": "Chipinge, Zimbabwe",
+      "aliases": []
+    },
+    {
+      "id": "12555",
+      "name": "JAFARI, Milad",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "20 Sep 1974",
+      "nationality": "Iran",
+      "pob": "Tehran, Iran",
+      "aliases": []
+    },
+    {
+      "id": "29542",
+      "name": "SHI, Min",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "20 May 1979",
+      "nationality": "China",
+      "pob": "Xuhui District, Shanghai, China",
+      "aliases": []
+    },
+    {
+      "id": "32453",
+      "name": "MONTEJO SAENZ, Axel Bladimir",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "26 Oct 1986",
+      "nationality": "Guatemala",
+      "pob": "Santa Ana Huista, Huehuetenango, Guatemala",
+      "aliases": [
+        "MOSH"
+      ]
+    },
+    {
+      "id": "51659",
+      "name": "SEMENOV, Dmitry Borisovich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "06 Aug 1981",
+      "nationality": "Russia",
+      "pob": "Moscow, Russia",
+      "aliases": []
+    },
+    {
+      "id": "29100",
+      "name": "GOHARDEHI, Mohsen",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "14 Sep 1985",
+      "nationality": "Iran",
+      "pob": "Sary, Iran",
+      "aliases": []
+    },
+    {
+      "id": "16534",
+      "name": "MAHMOUDI, Gholamreza",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "03 Feb 1958",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "15645",
+      "name": "KALASHOV, Zakhary Knyazevich",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "20 Mar 1953",
+      "nationality": "Georgia",
+      "pob": "Tbilisi, Georgia",
+      "aliases": [
+        "SHAKRO KURTI",
+        "SHAKRO MOLODOY",
+        "SHAKRO MALADOI"
+      ]
+    },
+    {
+      "id": "39162",
+      "name": "ARZATE GARCIA, Alfonso",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "02 Dec 1973",
+      "nationality": "Mexico",
+      "pob": "Baja California, Mexico",
+      "aliases": [
+        "AQUILES"
+      ]
+    },
+    {
+      "id": "11361",
+      "name": "GRIFFIN, Paul Nicholas",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "16 Feb 1964",
+      "nationality": "United Kingdom.",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22997",
+      "name": "MUN, Kyong Hwan",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "22 Aug 1967",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32631",
+      "name": "DRYL, Hleb Uladzimiravich",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "12 May 1980",
+      "nationality": "Belarus",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "12735",
+      "name": "AL-ASSAD, Bashar",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "11 Sep 1965",
+      "nationality": "Syria",
+      "pob": "Damascus, Syria",
+      "aliases": []
+    },
+    {
+      "id": "56647",
+      "name": "FLORES DE MALPICA, Eloisa",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "01 Dec 1948",
+      "nationality": "Venezuela",
+      "pob": "Tinaquillo, Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "17809",
+      "name": "NOGUERA PIETRI, Justo Jose",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "15 Mar 1961",
+      "nationality": "Venezuela",
+      "pob": "Piritu, Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "7653",
+      "name": "BAJAGIC, Zvonko",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "06 Sep 1953",
+      "nationality": "",
+      "pob": "Vlasenica, Bosnia-Herzegovina",
+      "aliases": [
+        "DUGA PUSKA"
+      ]
+    },
+    {
+      "id": "29803",
+      "name": "MEHRI, Mohammad Hassan",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "04 Jul 1964",
+      "nationality": "Iran",
+      "pob": "Ahar, Iran",
+      "aliases": []
+    },
+    {
+      "id": "22612",
+      "name": "CHI, Yupeng",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "22 May 1969",
+      "nationality": "China",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22948",
+      "name": "GHAFFARINIA, Omid",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "24 Jun 1990",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "15951",
+      "name": "BU ALI SINA PETROCHEMICAL COMPANY",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22556",
+      "name": "RYAUZOV, Denis Yuryevich",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "23 May 1974",
+      "nationality": "Russia",
+      "pob": "Omsk, Siberia, Russia",
+      "aliases": []
+    },
+    {
+      "id": "32753",
+      "name": "VASILIEV, Kirill Yurievich",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "22 Feb 1973",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "6905",
+      "name": "HUSAYN, Zayn al-Abidin Muhammad",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "12 Mar 1971",
+      "nationality": "Palestinian",
+      "pob": "Riyadh, Saudi Arabia",
+      "aliases": [
+        "ABU ZUBAIDA",
+        "ABU ZUBAYDAH"
+      ]
+    },
+    {
+      "id": "6715",
+      "name": "ARELLANO FELIX, Benjamin Alberto",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "08 Nov 1953",
+      "nationality": "Mexico",
+      "pob": "Sinaloa, Mexico",
+      "aliases": []
+    },
+    {
+      "id": "52943",
+      "name": "MOALEMI, Ali",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "21 Mar 1966",
+      "nationality": "Iran",
+      "pob": "Sari, Iran",
+      "aliases": []
+    },
+    {
+      "id": "23252",
+      "name": "GERTLER, Dan",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "23 Dec 1973",
+      "nationality": "Israel",
+      "pob": "Tel Aviv, Israel",
+      "aliases": []
+    },
+    {
+      "id": "12560",
+      "name": "DURANSOY, Cagri",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "04 Aug 1985",
+      "nationality": "Turkey",
+      "pob": "Kadikoy, Turkey",
+      "aliases": []
+    },
+    {
+      "id": "29543",
+      "name": "LIN, Zuoyou",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "10 Apr 1975",
+      "nationality": "China",
+      "pob": "Wenling County, Taizhou District, Zhejiang Province, China",
+      "aliases": []
+    },
+    {
+      "id": "32454",
+      "name": "MOLINA MONTEJO, Werner Dario",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "12 Nov 1984",
+      "nationality": "Guatemala",
+      "pob": "Santa Ana Huista, Huehuetenango, Guatemala",
+      "aliases": []
+    },
+    {
+      "id": "51669",
+      "name": "SHEREMETTSEV, Eduard Mikhailovich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "08 Feb 1979",
+      "nationality": "Russia",
+      "pob": "Village of Karl Liebknecht, Kurchatovsky District, Kursk Region, Russia",
+      "aliases": []
+    },
+    {
+      "id": "29102",
+      "name": "RAHNAVARD, Alireza",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "21 Mar 1980",
+      "nationality": "Iran",
+      "pob": "Shiraz, Iran",
+      "aliases": []
+    },
+    {
+      "id": "24521",
+      "name": "YEGANE, Gulnihal",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "15 Sep 1975",
+      "nationality": "Turkey",
+      "pob": "Karabuk, Kula, Turkey",
+      "aliases": []
+    },
+    {
+      "id": "15647",
+      "name": "KASENOV, Adilet Zhakypovich",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "08 Jun 1983",
+      "nationality": "Kyrgyzstan",
+      "pob": "Naryn, Kyrgyzstan",
+      "aliases": []
+    },
+    {
+      "id": "39163",
+      "name": "ARZATE GARCIA, Rene",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "11 Jun 1983",
+      "nationality": "Mexico",
+      "pob": "Baja California, Mexico",
+      "aliases": [
+        "LA RANA"
+      ]
+    },
+    {
+      "id": "11362",
+      "name": "ALGUADIS, Selim",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "27 May 1944",
+      "nationality": "Turkey",
+      "pob": "Turkey",
+      "aliases": []
+    },
+    {
+      "id": "22998",
+      "name": "KWAK, Chong-chol",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "01 Jan 1975",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32632",
+      "name": "LAPYR, Uladzimir Iosifavich",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "21 Aug 1977",
+      "nationality": "Belarus",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "12740",
+      "name": "AL-SHAAR, Mohammad Ibrahim",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "1950",
+      "nationality": "Syria",
+      "pob": "Lattakia Province, Syria",
+      "aliases": []
+    },
+    {
+      "id": "56648",
+      "name": "MALPICA TORREALBA, Carlos Evelio",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "20 Feb 1947",
+      "nationality": "Venezuela",
+      "pob": "Tinaquillo, Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "17810",
+      "name": "GONZALEZ LOPEZ, Gustavo Enrique",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "02 Nov 1960",
+      "nationality": "Venezuela",
+      "pob": "Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "7655",
+      "name": "BANOVIC, Predrag",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "28 Oct 1969",
+      "nationality": "",
+      "pob": "Prijedor, Bosnia-Herzegovina",
+      "aliases": []
+    },
+    {
+      "id": "29804",
+      "name": "NAFTCHI, Mohsen Raeesi",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "16 Feb 1988",
+      "nationality": "Iran",
+      "pob": "Tehran, Iran",
+      "aliases": []
+    },
+    {
+      "id": "34021",
+      "name": "SOIN, Dmitriy Yurevich",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "07 Aug 1969",
+      "nationality": "Russia",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22949",
+      "name": "SAEDI, Nader",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "22 Feb 1990",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": [
+        "turk_server",
+        "turkserver",
+        "tahersaedi"
+      ]
+    },
+    {
+      "id": "15952",
+      "name": "MOBIN PETROCHEMICAL COMPANY",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": [
+        "MPC"
+      ]
+    },
+    {
+      "id": "30868",
+      "name": "TERENTIEV, Vladimir Nikolaevich",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "11 Nov 1977",
+      "nationality": "Russia",
+      "pob": "Voronezh, Russian Federation",
+      "aliases": []
+    },
+    {
+      "id": "34336",
+      "name": "DMITRIEV, Kirill Aleksandrovich",
+      "type": "individual",
+      "program": "RUSSIA-EO14024",
+      "dob": "12 Apr 1975",
+      "nationality": "Russia",
+      "pob": "Kyiv, Ukraine",
+      "aliases": []
+    },
+    {
+      "id": "6906",
+      "name": "AL-IRAQI, Abd al-Hadi",
+      "type": "individual",
+      "program": "SDGT",
+      "dob": "1961",
+      "nationality": "Iraq",
+      "pob": "Mosul, Iraq",
+      "aliases": []
+    },
+    {
+      "id": "6857",
+      "name": "CARDENAS GUILLEN, Osiel",
+      "type": "individual",
+      "program": "SDNTK",
+      "dob": "18 May 1967",
+      "nationality": "Mexico",
+      "pob": "Tamaulipas, Mexico",
+      "aliases": [
+        "SALINAS AGUILAR, Jorge",
+        "CARDENAS CASTILLO, Osiel"
+      ]
+    },
+    {
+      "id": "52947",
+      "name": "GERAMI, Gholamhossein",
+      "type": "individual",
+      "program": "IRAN-EO13902",
+      "dob": "21 Mar 1971",
+      "nationality": "Iran",
+      "pob": "Aghajari, Iran",
+      "aliases": []
+    },
+    {
+      "id": "23255",
+      "name": "DEBOUTTE, Pieter Albert",
+      "type": "individual",
+      "program": "GLOMAG",
+      "dob": "15 Jun 1966",
+      "nationality": "Belgium",
+      "pob": "Roeselare, Flanders, Belgium",
+      "aliases": []
+    },
+    {
+      "id": "15573",
+      "name": "MOZAFFARINIA, Reza",
+      "type": "individual",
+      "program": "NPWMD] [IFSR",
+      "dob": "1959",
+      "nationality": "Iran",
+      "pob": "Isfahan, Iran",
+      "aliases": []
+    },
+    {
+      "id": "29544",
+      "name": "AMIN, Alireza",
+      "type": "individual",
+      "program": "IRAN-EO13846",
+      "dob": "1965",
+      "nationality": "Iran",
+      "pob": "Darab, Iran",
+      "aliases": []
+    },
+    {
+      "id": "34236",
+      "name": "SANCHEZ FARFAN, Wilder Emilio",
+      "type": "individual",
+      "program": "ILLICIT-DRUGS-EO14059",
+      "dob": "27 Sep 1980",
+      "nationality": "Ecuador",
+      "pob": "Chacras, Arenillas, El Oro, Ecuador",
+      "aliases": [
+        "GATO"
+      ]
+    },
+    {
+      "id": "51672",
+      "name": "BOBYLEV, Peter Mikhailovich",
+      "type": "individual",
+      "program": "UKRAINE-EO13662] [RUSSIA-EO14024",
+      "dob": "21 Jul 1980",
+      "nationality": "Russia",
+      "pob": "Chelyabinsk, Russia",
+      "aliases": []
+    },
+    {
+      "id": "29103",
+      "name": "YAHYA ZADEH, Hamidreza",
+      "type": "individual",
+      "program": "IRAN",
+      "dob": "12 Oct 1961",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "26385",
+      "name": "TALEBZADEH, Zeinab Mehanna",
+      "type": "individual",
+      "program": "SDGT] [IFSR",
+      "dob": "19 Oct 1969",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "15970",
+      "name": "BERCIAN MANCHON, Moris Alexander",
+      "type": "individual",
+      "program": "TCO",
+      "dob": "30 Oct 1984",
+      "nationality": "El Salvador",
+      "pob": "San Salvador, El Salvador",
+      "aliases": [
+        "EL BARNEY"
+      ]
+    },
+    {
+      "id": "39377",
+      "name": "HURTADO OLASCOAGA, Johnny",
+      "type": "individual",
+      "program": "SDGT] [ILLICIT-DRUGS-EO14059",
+      "dob": "01 Mar 1973",
+      "nationality": "Mexico",
+      "pob": "Guerrero, Mexico",
+      "aliases": [
+        "EL PESCADO",
+        "EL MOJARRO",
+        "EL MUHADO"
+      ]
+    },
+    {
+      "id": "11363",
+      "name": "CIRE, Kursad Zafer",
+      "type": "individual",
+      "program": "NPWMD",
+      "dob": "30 Aug 1967",
+      "nationality": "Turkey",
+      "pob": "Germany",
+      "aliases": []
+    },
+    {
+      "id": "22999",
+      "name": "RYOM, Hui-bong",
+      "type": "individual",
+      "program": "DPRK4",
+      "dob": "18 Sep 1961",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "32675",
+      "name": "HARA, Dzmitry Iurevich",
+      "type": "individual",
+      "program": "BELARUS-EO14038",
+      "dob": "04 May 1970",
+      "nationality": "Belarus",
+      "pob": "Tbilisi, Georgia",
+      "aliases": []
+    },
+    {
+      "id": "12748",
+      "name": "QUDSIYAH, Abdul Fatah",
+      "type": "individual",
+      "program": "PAARSSR-EO13894",
+      "dob": "1950",
+      "nationality": "Syria",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "56649",
+      "name": "MALPICA FLORES, Iriamni",
+      "type": "individual",
+      "program": "VENEZUELA-EO13850",
+      "dob": "15 Oct 1975",
+      "nationality": "Venezuela",
+      "pob": "Caracas, Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "17812",
+      "name": "VIVAS LANDINO, Miguel Alcides",
+      "type": "individual",
+      "program": "VENEZUELA",
+      "dob": "08 Jul 1961",
+      "nationality": "Venezuela",
+      "pob": "Venezuela",
+      "aliases": []
+    },
+    {
+      "id": "7656",
+      "name": "BEQIRI, Idajet",
+      "type": "individual",
+      "program": "BALKANS",
+      "dob": "20 Feb 1951",
+      "nationality": "",
+      "pob": "Mallakaster Fier, Albania.",
+      "aliases": []
+    },
+    {
+      "id": "29805",
+      "name": "MOSTAFAEI, Saeed",
+      "type": "individual",
+      "program": "IRAN-HR",
+      "dob": "16 Sep 1986",
+      "nationality": "Iran",
+      "pob": "Khoy, Iran",
+      "aliases": []
+    },
+    {
+      "id": "39660",
+      "name": "RI, Sok",
+      "type": "individual",
+      "program": "DPRK3",
+      "dob": "28 Jul 1973",
+      "nationality": "Korea, North",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "22951",
+      "name": "FATHI, Ahmad",
+      "type": "individual",
+      "program": "CYBER2",
+      "dob": "11 Sep 1978",
+      "nationality": "Iran",
+      "pob": "",
+      "aliases": [
+        "MOHAMMADI, Farhad",
+        "M3S3C3",
+        "M3HRAN"
+      ]
+    },
+    {
+      "id": "15953",
+      "name": "NOURI PETROCHEMICAL COMPANY",
+      "type": "entity",
+      "program": "IRAN] [NPWMD] [IFSR",
+      "dob": "",
+      "nationality": "",
+      "pob": "",
+      "aliases": []
+    },
+    {
+      "id": "31571",
+      "name": "KULINICH, Larisa Vitalievna",
+      "type": "individual",
+      "program": "UKRAINE-EO13660",
+      "dob": "02 Mar 1976",
+      "nationality": "Ukraine",
+      "pob": "Ostapovka, Mirgorod District, Poltava Oblast, Ukraine",
+      "aliases": []
+    }
+  ]
+}
